@@ -23,7 +23,7 @@ Sisutüüp toimib järeleproovitult Moodle'is, WordPressis ja LumiDesktopis.
 
 ## Sõltuvus
 
-Redaktor vajab teeki [H5PEditor.CorrectErrorsMarkerLabel](https://github.com/urmasv/H5PEditor.CorrectErrorsMarkerLabel) (`library.json` → `editorDependencies`).
+Redaktor vajab teeki [H5PEditor.CorrectErrorsMarkerLabel](https://github.com/urmasv/h5p-editor-correct-errors-marker-label) (`library.json` → `editorDependencies`).
 
 Hoidla juur on teegi juur, ehitamist pole vaja.
 
@@ -64,7 +64,7 @@ The content type has been tested and works in Moodle, WordPress and LumiDesktop.
 
 ## Dependency
 
-The editor requires the library [H5PEditor.CorrectErrorsMarkerLabel](https://github.com/urmasv/H5PEditor.CorrectErrorsMarkerLabel) (`library.json` → `editorDependencies`).
+The editor requires the library [H5PEditor.CorrectErrorsMarkerLabel](https://github.com/urmasv/h5p-editor-correct-errors-marker-label) (`library.json` → `editorDependencies`).
 
 The repository root is the library root; no build step is needed.
 
